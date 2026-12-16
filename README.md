@@ -9,5 +9,5 @@
 ## Dependencies
 - [Majrusz Library](https://github.com/Volkolyan/majruszlibrary-neo)
 
-## Where is Majrusz's Progressive Difficulty Neo available?
+## Where is Majrusz's Progressive Difficulty Neo officially available?
 - [Modrinth Comming soon]
