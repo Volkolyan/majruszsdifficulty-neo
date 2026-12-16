@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "majruszsdifficulty:enderium_helmet",
+    "majruszsdifficulty:tattered_helmet",
+    "majruszsdifficulty:enderium_chestplate",
+    "majruszsdifficulty:tattered_chestplate",
+    "majruszsdifficulty:enderium_leggings",
+    "majruszsdifficulty:tattered_leggings",
+    "majruszsdifficulty:enderium_boots",
+    "majruszsdifficulty:tattered_boots"
+  ]
+}
