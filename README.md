@@ -11,3 +11,4 @@
 
 ## Where is Majrusz's Progressive Difficulty Neo officially available?
 - [Modrinth Comming soon]
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/majruszs-progressive-difficulty-neo)
