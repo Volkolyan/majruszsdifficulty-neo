@@ -20,11 +20,9 @@
     "${mod_id}-common.mixins.json"
   ],
   "depends": {
-    "fabric": "*",
+    "fabric-api": "*",
+    "java": ">=21",
     "minecraft": "${fabric_minecraft_version_range}",
     "majruszlibrary": "${fabric_majruszlibrary_version_range}"
-  },
-  "custom": {
-    "update": "${mod_update}"
   }
 }

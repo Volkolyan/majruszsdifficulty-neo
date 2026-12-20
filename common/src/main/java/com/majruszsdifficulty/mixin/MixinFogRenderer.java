@@ -21,7 +21,7 @@ public abstract class MixinFogRenderer {
 		at = @At(
 			by = -3,
 			shift = At.Shift.BY,
-			target = "Lcom/mojang/blaze3d/systems/RenderSystem;clearColor (FFFF)V",
+			target = "Lcom/mojang/blaze3d/systems/RenderSystem;clearColor(FFFF)V",
 			value = "INVOKE"
 		),
 		method = "setupColor (Lnet/minecraft/client/Camera;FLnet/minecraft/client/multiplayer/ClientLevel;IF)V"

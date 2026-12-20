@@ -62,10 +62,13 @@ public class MajruszsDifficulty {
 	public static final com.majruszlibrary.data.WorldData WORLD_DATA = HELPER.worldData( WorldData.class ).client( WorldData.Client.class ).create();
 
 	// Registry Groups
+    public static final RegistryGroup< CreativeModeTab > CREATIVE_MODE_TABS = HELPER.create( BuiltInRegistries.CREATIVE_MODE_TAB );
 	public static final RegistryGroup< Block > BLOCKS = HELPER.create( BuiltInRegistries.BLOCK );
-	public static final RegistryGroup< CreativeModeTab > CREATIVE_MODE_TABS = HELPER.create( BuiltInRegistries.CREATIVE_MODE_TAB );
 	public static final RegistryGroup< EntityType< ? > > ENTITY_TYPES = HELPER.create( BuiltInRegistries.ENTITY_TYPE );
-	public static final RegistryGroup< Item > ITEMS = HELPER.create( BuiltInRegistries.ITEM );
+    static {
+        var ignored = CustomArmorMaterial.ENDERIUM;
+    }
+    public static final RegistryGroup< Item > ITEMS = HELPER.create( BuiltInRegistries.ITEM );
     public static final RegistryGroup< LootItemFunctionType< ? > > LOOT_FUNCTIONS = HELPER.create( BuiltInRegistries.LOOT_FUNCTION_TYPE );
     public static final RegistryGroup< MobEffect > MOB_EFFECTS = HELPER.create( BuiltInRegistries.MOB_EFFECT );
 	public static final RegistryGroup< ParticleType< ? > > PARTICLES = HELPER.create( BuiltInRegistries.PARTICLE_TYPE );
